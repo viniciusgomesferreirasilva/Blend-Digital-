@@ -1,29 +1,39 @@
 # Blend Digital
 
-Versão atual importada do Floot em 5 de outubro de 2026. Esta versão agora ocupa a raiz do repositório; os arquivos da versão anterior do Google AI Studio foram removidos da branch main.
+Aplicação web da Blend Digital com página inicial e uma área de notícias.
 
-## Executar
+## Tecnologias
 
-`npm install` — instalar dependências.
-`npm run dev` — iniciar desenvolvimento.
-`npm run build` — compilar para produção.
-`npm run preview` — conferir a compilação.
+React, TypeScript, Vite e React Router.
 
-A configuração .npmrc habilita legacy-peer-deps para compatibilidade das dependências originais. A compilação desta configuração passou na transferência.
+## Executar localmente
 
-## Estrutura
+Requer Node.js e npm.
 
-- pages/_index.tsx: página inicial.
-- pages/blend-news.tsx: revista e matérias.
-- components/ e helpers/: componentes e utilitários originais.
-- public/_cdn/static/: cinco imagens exportadas, com as URLs originais preservadas.
-- base.css: estilos globais.
-- main.tsx: entrada React e rotas adicionadas para execução fora do Floot.
+```bash
+npm install
+npm run dev
+```
 
-O projeto Floot não possui banco de dados; o conteúdo atual está nos arquivos. Não foram transferidas credenciais, histórico de conversas, histórico de versões do Floot ou aplicativos móveis. Os arquivos *.example.tsx são exemplos do editor Floot e não são usados na aplicação publicada.
+Para gerar os arquivos de produção, execute `npm run build`. Para conferir a compilação localmente, execute `npm run preview`.
 
-Para hospedar, configure fallback de rotas para index.html, incluindo /blend-news. As fontes externas usam Google Fonts.
+## Páginas e estrutura
 
-## Continuar no Codex
+- `pages/_index.tsx`: página inicial.
+- `pages/blend-news.tsx`: página de notícias.
+- `components/` e `helpers/`: componentes e utilitários.
+- `main.tsx`: inicialização do React e configuração das rotas.
 
-Selecione este repositório e a branch main. O aplicativo está na raiz, sem necessidade de entrar na antiga pasta floot. Preserve os textos, imagens e identidade visual atuais, salvo pedido explícito de alteração.
+O conteúdo está nos arquivos do projeto; o repositório não configura um banco de dados. A hospedagem deve direcionar rotas como `/blend-news` para a aplicação.
+
+## Capturas de tela
+
+Adicione imagens atuais em `docs/screenshots/` e atualize esta seção quando estiverem disponíveis.
+
+## Aprendizados e contribuições
+
+Este repositório permite estudar componentes React, rotas e estilos de uma aplicação web. Como projeto ligado a uma marca, apresente somente as contribuições que você realizou e tem autorização para divulgar. Detalhe aqui as tarefas que fez e o que aprendeu.
+
+## Uso de ferramentas de IA
+
+Registre aqui, de forma específica, quais ferramentas foram usadas, em quais partes, e o que você revisou ou alterou. Não atribua autoria a si mesmo em trechos que não escreveu ou não consegue explicar.
